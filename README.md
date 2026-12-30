@@ -58,6 +58,8 @@ Without a key, the Online tab shows a card with a button that takes you to Setti
 
 ## Download
 
+Download the latest debug APK: [apk/wallpaper-studio-v1.1.0-debug.apk](https://github.com/raja-lab500/wallpaper-studio/raw/main/apk/wallpaper-studio-v1.1.0-debug.apk). It is a debug build, so to sideload it, allow installs from unknown sources on your phone when Android asks.
+
 Debug builds of the app and source are shared as Google Drive files. These are not signed release builds.
 
 | Item | Version | Link |
